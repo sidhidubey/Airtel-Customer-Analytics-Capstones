@@ -1,0 +1,6 @@
+{
+  "contact_cost_inr": 1000,
+  "best_threshold_on_tested_grid": 0.7,
+  "net_value_inr": 8880.0,
+  "note": "The tested threshold grid ends at 0.70."
+}

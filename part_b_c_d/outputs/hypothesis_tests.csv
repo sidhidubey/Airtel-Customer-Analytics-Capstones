@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,One-sample t-test: mean closed-ticket resolution time vs 24 hours,7.304176284104493,3491,3.4391931805542524e-13,reject_H0
+T2,Independent two-sample t-test: weekday vs weekend mean resolution time,-1.3413185632874682,3490,0.17990432259572067,fail_to_reject_H0
+T3,Paired t-test: agent hours_before minus hours_after,4.818961631162931,29,4.194968268798847e-05,reject_H0
+T4,One-way ANOVA: four metro-city mean resolution times,12.381246932660217,3,4.9639262232253783e-08,reject_H0
+T5,Chi-square independence: metro city and support channel,42.39083903174848,6,1.53930138850566e-07,reject_H0
