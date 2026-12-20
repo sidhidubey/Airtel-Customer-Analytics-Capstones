@@ -239,4 +239,4 @@ Important limitations:
 
 After pushing this project to your own GitHub repository, replace the line below with the actual repository URL. Do not submit a made-up link.
 
-**GitHub repository:** `ADD_YOUR_GITHUB_REPOSITORY_URL_HERE`
+**GitHub repository:** `https://github.com/sidhidubey/Airtel-Customer-Analytics-Capstones.git`
