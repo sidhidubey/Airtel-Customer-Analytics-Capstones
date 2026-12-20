@@ -236,7 +236,4 @@ Important limitations:
 - Model associations are not causal explanations. Human review, monitoring, privacy controls and fairness checks are required before deployment.
 
 ## 11. Submission repository link
-
-After pushing this project to your own GitHub repository, replace the line below with the actual repository URL. Do not submit a made-up link.
-
 **GitHub repository:** `https://github.com/sidhidubey/Airtel-Customer-Analytics-Capstones.git`
